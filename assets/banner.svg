@@ -1,0 +1,100 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yashaswini — Green Gradient Profile Banner">
+  <defs>
+    <!-- Main Black-to-Emerald Gradient Backdrop -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030705"/>
+      <stop offset="45%" stop-color="#051B14"/>
+      <stop offset="80%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <!-- Neon Emerald Accent Gradient -->
+    <linearGradient id="neonGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#00FF88"/>
+      <stop offset="75%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#064E3B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft Radial Glows -->
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1010 90) rotate(135) scale(420 260)">
+      <stop offset="0%" stop-color="#00FF88" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#030705" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 260) rotate(-25) scale(360 200)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#030705" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle Tech Grid Pattern -->
+    <pattern id="techGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#10B981" stroke-width="0.6" stroke-opacity="0.13"/>
+    </pattern>
+
+    <!-- Card Clip -->
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="316" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Rounded Container -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#techGrid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowRight)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowLeft)"/>
+
+    <!-- Layered Emerald & Neon Green Waves -->
+    <path d="M0 245 C 240 205, 460 295, 760 235 C 940 198, 1080 225, 1200 190 L 1200 320 L 0 320 Z" fill="#064E3B" fill-opacity="0.38"/>
+    <path d="M0 268 C 300 235, 580 310, 880 255 C 1020 228, 1120 245, 1200 222 L 1200 320 L 0 320 Z" fill="#10B981" fill-opacity="0.16"/>
+    <path d="M0 268 C 300 235, 580 310, 880 255 C 1020 228, 1120 245, 1200 222" stroke="url(#neonGrad)" stroke-width="2" fill="none"/>
+
+    <!-- Geometric Decorative Nodes (Right Side) -->
+    <g opacity="0.85">
+      <circle cx="965" cy="95" r="56" stroke="#10B981" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="6 6"/>
+      <circle cx="965" cy="95" r="34" stroke="#00FF88" stroke-width="1.5" stroke-opacity="0.55"/>
+      <circle cx="965" cy="95" r="6" fill="#00FF88">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1065" cy="148" r="4" fill="#10B981"/>
+      <circle cx="885" cy="145" r="3.5" fill="#A7F3D0"/>
+      <line x1="965" y1="95" x2="1065" y2="148" stroke="#10B981" stroke-width="1" stroke-opacity="0.45"/>
+      <line x1="965" y1="95" x2="885" y2="145" stroke="#00FF88" stroke-width="1" stroke-opacity="0.4"/>
+      <text x="965" y="100" text-anchor="middle" fill="#FFFFFF" font-family="'Consolas', 'Courier New', monospace" font-size="14" font-weight="700" opacity="0.9">&lt;/&gt;</text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(72, 54)">
+      <rect x="0" y="0" width="338" height="32" rx="16" fill="#04150E" stroke="#10B981" stroke-width="1.2"/>
+      <circle cx="18" cy="16" r="4.5" fill="#00FF88">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="21" fill="#D1FAE5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.8">3RD YEAR B.TECH CSE  •  @reddyyashu672-debug</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="72" y="156" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="64" font-weight="800" letter-spacing="-0.5">
+      Yashaswini
+    </text>
+
+    <!-- Neon Accent Underline -->
+    <rect x="74" y="172" width="110" height="4" rx="2" fill="#00FF88"/>
+    <rect x="192" y="172" width="38" height="4" rx="2" fill="#10B981" fill-opacity="0.65"/>
+
+    <!-- Subtitle -->
+    <text x="74" y="214" fill="#ECFDF5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" letter-spacing="0.3">
+      Computer Science Engineering Student  •  Aspiring Software Developer
+    </text>
+
+    <!-- Focus Tags -->
+    <text x="74" y="246" fill="#6EE7B7" font-family="'Consolas', 'Courier New', monospace" font-size="14.5" font-weight="600" letter-spacing="0.6">
+      Python  |  Web Development (MERN)  |  Artificial Intelligence  |  Machine Learning  |  RAG
+    </text>
+  </g>
+
+  <!-- Crisp Border Frame -->
+  <rect x="2" y="2" width="1196" height="316" rx="22" stroke="#10B981" stroke-opacity="0.65" stroke-width="2" fill="none"/>
+</svg>
